@@ -5,7 +5,7 @@
 ## Структура
 
     index.html          целата страница: HTML, CSS, JavaScript и вградени фонтови
-    img/                146 слики (.webp, плус og.jpg и apple-touch-icon.png)
+    img/                155 датотеки: 147 слики се користат на страницата (.webp, плус og.jpg и apple-touch-icon.png), а 8 (alb-*) се резерва за галеријата и не се прикажани
     robots.txt          правила за пребарувачи
     sitemap.xml         мапа на сајтот
     README.md           овој опис
