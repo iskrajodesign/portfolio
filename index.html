@@ -359,7 +359,17 @@ button:focus-visible{outline:2px solid #e5838a;outline-offset:3px}
 .cs-o[aria-pressed="true"] > span:not(.cs-n){color:var(--ink)}
 .mark{position:absolute;inset:-6px;width:calc(100% + 12px);height:calc(100% + 12px);fill:none;stroke:var(--safe);stroke-width:3;stroke-linecap:round;opacity:0;pointer-events:none}
 .cs-o[aria-pressed="true"] .mark{opacity:1}
-.cs-o[aria-pressed="true"]{background:#473b35;border-color:transparent}
+.cs-o[aria-pressed="true"]{background:var(--ink);border-color:transparent}
+.cs-o,.cs-o em,.cs-o b,.cs-o > span:not(.cs-n){transition:background-color .3s ease,color .3s ease,border-color .3s ease}
+.cs-o[aria-pressed="true"] em{color:#5a524a}
+.cs-o[aria-pressed="true"] b{color:#1c1917}
+.cs-o[aria-pressed="true"] > span:not(.cs-n){color:#2f2a26}
+@media (hover:hover){
+.cs-o:hover{background:var(--ink);border-color:transparent;cursor:pointer}
+.cs-o:hover em{color:#5a524a}
+.cs-o:hover b{color:#1c1917}
+.cs-o:hover > span:not(.cs-n){color:#2f2a26}
+}
 .cs-bot{margin-top:40px;display:flex;align-items:center;color:var(--dim);font-size:16px}
 /* C big list */
 .ls{margin-top:14px;display:grid;grid-template-columns:1fr 1.35fr;gap:48px;align-items:start}
@@ -878,7 +888,7 @@ main:focus{outline:none}
   .A .kb:not(.fill):hover{background:#1c1917;color:var(--ink)}
   .btn:hover,.nv-cta:hover,.pd-live:hover,.kb:hover,.cv-arr:hover,.pause:hover,.chips button:hover,.cs-o:hover,.fr[data-p]:hover,.pd-x:hover{transform:translateY(-2px)}
   .btn:hover,.nv-cta:hover,.pd-live:hover,.cv-arr:hover,.pause:hover,.chips button:hover,.pd-x:hover{box-shadow:0 0 0 1px #e5838a}
-  .cs-o:hover,.fr[data-p]:hover{box-shadow:0 0 0 1px rgba(229,131,138,.75)}
+  .fr[data-p]:hover{box-shadow:0 0 0 1px rgba(229,131,138,.75)}
   .A .kb:hover,.A .chips button:hover{box-shadow:0 0 0 1px var(--safe)}
 }
 @media (prefers-reduced-motion:reduce){.btn:hover,.nv-cta:hover,.pd-live:hover,.kb:hover,.cv-arr:hover,.pause:hover,.chips button:hover,.cs-o:hover,.fr[data-p]:hover,.pd-x:hover{transform:none!important}}
@@ -1707,21 +1717,21 @@ mk:{lab:"Понуда",step:function(n){return"Чекор "+n+" од 3"},svcLab:
  name:"Име и презиме",email:"Е-пошта",phone:"Телефон",note:"Белешка",opt:"(по желба)",pName:"Марија Петровска",pEmail:"marija@primer.com",pPhone:"70 123 456",
  back:"Назад",next:"Продолжи",send:"Испратете ↗",sending:"Се испраќа...",errName:"Внесете го вашето име.",errEmail:"Внесете исправна е-маил адреса.",errNet:"Не успеа.",errMail:"Испратете го преку вашата е-пошта",
  done:"Испратено",doneP:"Барањето е испратено. Одговорот ќе стигне на ",s:["Услуга","Важно ми е","Почеток","Име и презиме","Е-пошта","Телефон","Белешка"],none:"Не е избрано",again:"Ново барање",
- hc:"Оставете ги вашите податоци",copy:"Испратете ми копија на е-поштата",ar:"Ви благодарам. Го добив вашето барање и ќе ви одговорам. Ова е копија од тоа што го испративте:",hSel:"Избравте:",hNext:"Продолжете кон понуда.",hNone:"Изберете картичка погоре. Потоа продолжете кон понуда."},
+ hc:"Оставете ги вашите податоци",copy:"Испратете ми копија на е-поштата",ar:"Ви благодарам. Го добив вашето барање и ќе ви одговорам. Ова е копија од тоа што го испративте:",hSel:"Избравте:",hNext:"Па продолжете кон понуда.",hNone:"Изберете картичка погоре. Потоа продолжете кон понуда."},
 en:{lab:"Quote",step:function(n){return"Step "+n+" of 3"},svcLab:"Selected service:",toSvc:"Back to services",intro:"Three short questions, then I will reply with a quote. First choose what matters to you.",h1:"What matters to you?",hint:"You can choose more than one answer.",
  goals:["More clients and enquiries","A professional, trustworthy look","A clearly presented offer and services","Easier organization and booking"],
  h2:"When would you start?",times:["Right away","In the next 2–4 weeks","In 2–3 months","Later / still exploring"],h3:"Where should I reply?",
  name:"Full name",email:"Email",phone:"Phone",note:"Note",opt:"(optional)",pName:"Maria Smith",pEmail:"maria@example.com",pPhone:"70 123 456",
  back:"Back",next:"Continue",send:"Send ↗",sending:"Sending...",errName:"Please enter your name.",errEmail:"Please enter a valid email address.",errNet:"It did not work.",errMail:"Send it from your own email",
  done:"Sent",doneP:"The request has been sent. The reply will arrive at ",s:["Service","What matters","Start","Full name","Email","Phone","Note"],none:"Not selected",again:"New request",
- hc:"Leave your details",copy:"Email me a copy",ar:"Thank you. I have received your request and will reply. This is a copy of what you sent:",hSel:"You chose:",hNext:"Continue to the quote.",hNone:"Choose a card above. Then continue to the quote."},
+ hc:"Leave your details",copy:"Email me a copy",ar:"Thank you. I have received your request and will reply. This is a copy of what you sent:",hSel:"You chose:",hNext:"Then continue to the quote.",hNone:"Choose a card above. Then continue to the quote."},
 sr:{lab:"Понуда",step:function(n){return"Корак "+n+" од 3"},svcLab:"Изабрана услуга:",toSvc:"Назад на услуге",intro:"Три кратка питања, па вам одговарам понудом. Прво изаберите шта вам је важно.",h1:"Шта вам је важно?",hint:"Можете да изаберете више одговора.",
  goals:["Више клијената и упита","Професионалан и поуздан изглед","Јасно приказана понуда и услуге","Лакша организација и заказивање"],
  h2:"Када бисте почели?",times:["Одмах","У наредне 2–4 недеље","За 2–3 месеца","Касније / још истражујем"],h3:"Где да вам одговорим?",
  name:"Име и презиме",email:"Е-пошта",phone:"Телефон",note:"Напомена",opt:"(по жељи)",pName:"Марија Петровић",pEmail:"marija@primer.com",pPhone:"70 123 456",
  back:"Назад",next:"Настави",send:"Пошаљите ↗",sending:"Шаље се...",errName:"Унесите ваше име.",errEmail:"Унесите исправну адресу е-поште.",errNet:"Није успело.",errMail:"Пошаљите преко ваше е-поште",
  done:"Послато",doneP:"Захтев је послат. Одговор ће стићи на ",s:["Услуга","Важно ми је","Почетак","Име и презиме","Е-пошта","Телефон","Напомена"],none:"Није изабрано",again:"Нови захтев",
- hc:"Оставите ваше податке",copy:"Пошаљите ми копију на е-пошту",ar:"Хвала вам. Примила сам ваш захтев и одговорићу вам. Ово је копија онога што сте послали:",hSel:"Изабрали сте:",hNext:"Наставите ка понуди.",hNone:"Изаберите картицу изнад. Затим наставите ка понуди."}};
+ hc:"Оставите ваше податке",copy:"Пошаљите ми копију на е-пошту",ar:"Хвала вам. Примила сам ваш захтев и одговорићу вам. Ово је копија онога што сте послали:",hSel:"Изабрали сте:",hNext:"Па наставите ка понуди.",hNone:"Изаберите картицу изнад. Затим наставите ка понуди."}};
 var cards=[].slice.call(document.querySelectorAll(".cs-o"));
 var MKT=T.mk,MKEM=cards.map(function(c){return c.querySelector("em").textContent.trim()});
 var S={copy:false,goal:[],time:-1,name:"",email:"",phone:"",note:"",step:1,done:false,busy:false,err:""};
@@ -1780,11 +1790,11 @@ root.addEventListener("click",function(e){
 /* копче „Побарајте понуда“: реченица пред него */
 var csb=document.querySelector(".cs-bot"),cta=csb&&csb.querySelector(".btn"),hint=null;
 if(csb&&cta){hint=document.createElement("p");hint.className="cs-hint";csb.insertBefore(hint,cta)}
-function upd(){if(hint){var t=L(),c=svc();hint.innerHTML=c?t.hSel+' <b>'+esc(c)+'</b>. '+t.hNext:t.hNone}if(!S.done&&root.innerHTML){read();render()}}
+function upd(){if(hint){var t=L(),c=svc();hint.textContent=t.hNext}if(!S.done&&root.innerHTML){read();render()}}
 document.addEventListener("click",function(e){
  var go=e.target.closest('.cs-bot .btn');
  if(go){e.preventDefault();e.stopImmediatePropagation();if(selIdx()<0&&cards[2])cards[2].click();var bf=document.getElementById("brief-a");if(bf)bf.hidden=true;var tg=document.querySelector('[data-open="brief-a"]');if(tg)tg.setAttribute("aria-expanded","false");root.hidden=false;if(S.done){S.goal=[];S.time=-1;S.name=S.email=S.phone=S.note="";S.done=false}S.err="";S.step=1;render();toPanel();return}
- if(e.target.closest(".cs-o"))setTimeout(upd,0);
+ var co=e.target.closest(".cs-o");if(co){if(co.getAttribute("aria-pressed")==="true"){co.setAttribute("aria-pressed","false");e.stopImmediatePropagation();e.preventDefault();root.hidden=true;setTimeout(upd,0);return}setTimeout(upd,0)}
  if(e.target.closest('[data-open="brief-a"],a[data-mail]'))root.hidden=true
 },true);
 new MutationObserver(function(){setTimeout(upd,0)}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
