@@ -439,8 +439,8 @@ button:focus-visible{outline:2px solid #e5838a;outline-offset:3px}
 .ph-t h3{font-family:var(--f-disp);font-weight:400;font-size:40px;line-height:1.15}
 .ph-t h3 i{color:#fff}
 .ph-t p{color:var(--dim)}
-.ph-loop{overflow:hidden;margin-top:26px;background:var(--deep);padding:38px 26px;position:relative}
-.ph-loop::before,.ph-loop::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,transparent 0 16px,#2e2825 16px 32px);pointer-events:none}
+.ph-loop{overflow:hidden;margin-top:26px;background:#0a0807;box-shadow:inset 0 0 0 1px #6b6259;padding:38px 26px;position:relative}
+.ph-loop::before,.ph-loop::after{content:"";position:absolute;left:0;right:-16px;height:14px;background-image:linear-gradient(90deg,#5a5047 16px,transparent 16px);background-size:32px 14px;background-position:0 0;background-repeat:space;pointer-events:none}
 .ph-loop::before{top:10px}.ph-loop::after{bottom:10px}
 .ph-track{display:flex;gap:14px;width:max-content;align-items:center;animation:phloop 200s linear infinite reverse}
 .ph-track img{height:200px;width:auto;cursor:zoom-in;max-width:none;display:block;border:8px solid var(--ink);border-bottom-width:22px}
@@ -1318,7 +1318,6 @@ main:focus{outline:none}
     <div class="tk-m">
       <h2 id="h-offer" class="tk-h">Доведете нов клиент додека работиме на вашиот проект и добивате <span class="brush">20% попуст</span>.</h2>
       <p class="tk-f">Препорачајте клиент <svg class="tk-ar" viewBox="0 0 44 14" aria-hidden="true" focusable="false"><path d="M1 7h40M34 1l7 6-7 6"/></svg> Ако договориме соработка <svg class="tk-ar" viewBox="0 0 44 14" aria-hidden="true" focusable="false"><path d="M1 7h40M34 1l7 6-7 6"/></svg> −20% на вашиот проект</p>
-      <a class="btn fill" href="#contact">Побарајте понуда</a>
     </div>
     <div class="tk-s" aria-hidden="true"><span class="tk-n">−20%</span><span class="tk-l">на вашиот проект</span></div>
   </div>
@@ -1652,7 +1651,7 @@ function upd(){t=0;if(rm)return;var nv=parseFloat(getComputedStyle(document.docu
 cs.forEach(function(c,i){var d=0;for(var j=i+1;j<n;j++)d+=q[j];var y=-STEP*d+(1-q[i])*(vh+200);c.style.transform="translate3d(0,"+y.toFixed(1)+"px,0) scale("+(1-.03*d).toFixed(4)+")";c.style.transformOrigin="50% 0";c.style.filter=d>0?"brightness("+(1-.12*d).toFixed(3)+")":"";c.style.visibility=q[i]<=0?"hidden":"";});}
 eq();addEventListener("resize",eq);addEventListener("load",eq);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(eq);
 addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(upd);},{passive:true});})();</script>
-<script>(function(){var f=document.querySelector(".ab-ph"),t=document.querySelector(".ab-bot-r");if(!f||!t)return;var im=f.querySelector("img");function fit(){im.style.height="";if(innerWidth<=820)return;var ex=f.offsetHeight-im.offsetHeight,h=t.offsetHeight-ex;if(h>200)im.style.height=h+"px";}fit();addEventListener("resize",fit);addEventListener("load",fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();</script>
+<script>(function(){var f=document.querySelector(".ab-ph"),t=document.querySelector(".ab-bot-r");if(!f||!t)return;var im=f.querySelector("img");function fit(){im.style.removeProperty("height");f.style.marginTop="";if(innerWidth<=820)return;f.style.marginTop="3px";var ex=f.offsetHeight-im.offsetHeight,h=t.offsetHeight-ex-3;if(h>200)im.style.setProperty("height",h+"px","important");}fit();addEventListener("resize",fit);addEventListener("load",fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);if(window.ResizeObserver){var ro=new ResizeObserver(function(){requestAnimationFrame(fit)});ro.observe(t);var hd=t.querySelector(".ph-t");if(hd)ro.observe(hd)}setTimeout(fit,400);setTimeout(fit,1500);})();</script>
 <script>document.querySelectorAll(".cv-more").forEach(function(b){b.addEventListener("click",function(){if(window.openPd)window.openPd(b.dataset.pd);});});</script>
 <!--i18n-->
 <script>
