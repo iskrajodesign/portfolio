@@ -4,8 +4,9 @@
 
 ## Структура
 
-    index.html          целата страница: HTML, CSS, JavaScript и вградени фонтови
-    img/                155 датотеки: 147 слики се користат на страницата (.webp, плус og.jpg и apple-touch-icon.png), а 8 (alb-*) се резерва за галеријата и не се прикажани
+    index.html          целата страница: HTML, CSS и JavaScript
+    img/                148 датотеки, сите се користат на страницата (.webp, плус og.jpg и apple-touch-icon.png)
+    fonts/              8 фонтови (woff2): Old Standard TT, Spectral и Unbounded, кирилица и латиница
     robots.txt          правила за пребарувачи
     sitemap.xml         мапа на сајтот
     README.md           овој опис
@@ -36,7 +37,7 @@
 
 ## Фонтови
 
-Old Standard TT, Spectral, JetBrains Mono и Unbounded (латиница и кирилица) се вградени во `index.html`. Нема повици кон Google. Лиценца OFL (Fontsource).
+Old Standard TT, Spectral и Unbounded (латиница и кирилица) се чуваат во папката `fonts/` како woff2. Нема повици кон Google. Лиценца OFL (Fontsource).
 
 ## Надворешни врски
 
