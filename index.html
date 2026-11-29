@@ -1033,6 +1033,9 @@ main:focus{outline:none}
 .pane h3{font-size:20px}
 @media (max-width:600px){.tk-n{font-size:56px}}
 @media (max-width:420px){.why-g .wy-k .wy-n{font-size:64px}}
+@media (max-width:1000px){.why-row{row-gap:72px}}
+@media (max-width:767px){.why-g .wy-k{min-width:0}.why-g .wy-k .wy-t{min-width:0;overflow-wrap:break-word}.why-g .wy-k .wy-n{flex:none;padding-right:.06em}}
+@media (max-width:380px){.why-g .wy-k .wy-n{font-size:56px}.why-g .wy-k .wy-t{font-size:16px}}
 
 /* v32 futer */
 .sf .in{gap:56px}
@@ -1662,7 +1665,7 @@ if(p)mk(p,p.querySelector(".ph-track"),200,1,false);
 <script>(function(){var w=document.querySelector(".why-g .wy"),g=document.querySelector(".why-g");if(!w||!g)return;var cs=[].slice.call(w.querySelectorAll(".wy-r")),n=cs.length,t=0,rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches,STEP=18;
 function eq(){if(rm)return;cs.forEach(function(c){c.style.minHeight="";});var m=0;cs.forEach(function(c){m=Math.max(m,c.offsetHeight);});cs.forEach(function(c){c.style.minHeight=m+"px";});w.style.height=m+"px";upd();}
 function cl(x){return Math.max(0,Math.min(1,x));}
-function upd(){t=0;if(rm)return;var nv=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nvh"))||140,r=g.getBoundingClientRect(),vh=innerHeight,seg=.6*vh,s=-(r.top-nv),q=[1];for(var i=1;i<n;i++)q[i]=cl((s-(i-1)*seg)/seg);
+function upd(){t=0;if(rm)return;STEP=innerWidth<=1000?10:18;var nv=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nvh"))||140,r=g.getBoundingClientRect(),vh=innerHeight,seg=.6*vh,s=-(r.top-nv),q=[1];for(var i=1;i<n;i++)q[i]=cl((s-(i-1)*seg)/seg);
 cs.forEach(function(c,i){var d=0;for(var j=i+1;j<n;j++)d+=q[j];var y=-STEP*d+(1-q[i])*(vh+200);c.style.transform="translate3d(0,"+y.toFixed(1)+"px,0) scale("+(1-.03*d).toFixed(4)+")";c.style.transformOrigin="50% 0";c.style.filter=d>0?"brightness("+(1-.12*d).toFixed(3)+")":"";c.style.visibility=q[i]<=0?"hidden":"";});}
 eq();addEventListener("resize",eq);addEventListener("load",eq);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(eq);
 addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(upd);},{passive:true});})();</script>
