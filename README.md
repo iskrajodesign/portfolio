@@ -18,18 +18,17 @@
 
 ## Објавување на GitHub Pages
 
-Репозиториум: `iskrajodesign/iskrajodesign.portfolio`, гранка `main`, папка `/ (root)`.
-Адреса: https://iskrajodesign.github.io/iskrajodesign.portfolio/
+Репозиториум: `iskrajodesign/portfolio`, гранка `main`, папка `/ (root)`.
+Адреса: https://iskrajodesign.github.io/portfolio/
 
-1. Качи ги `index.html`, `robots.txt`, `sitemap.xml` и целата папка `img/` во коренот на репозиториумот.
-2. Settings, Pages, Source: "Deploy from a branch", Branch: `main`, папка `/ (root)`.
-3. По 1 до 2 минути сајтот е онлајн.
+Објавувањето е преку Git push во гранката `main`. Нема build и нема дополнителни чекори.
 
-Забелешка: GitHub дозволува најмногу 100 датотеки по едно качување преку веб-страницата. Затоа фонтовите се вградени во `index.html`. Ако качуваш рачно, подели ја папката `img/` на два дела.
+Подесување (еднаш): Settings, Pages, Source: "Deploy from a branch", Branch: `main`, папка `/ (root)`.
+По секој push, сајтот се освежува за 1 до 2 минути. Ако промената не се гледа, направи тврдо освежување (Ctrl+Shift+R).
 
 ## Адреса во `<head>`, sitemap и robots
 
-`canonical`, `og:url`, `og:image`, JSON-LD, `sitemap.xml` и `robots.txt` во моментов покажуваат на https://iskrajodesign.vercel.app/. Тие не се менуваат додека не се потврди конечната адреса на сајтот. Кога ќе се потврди, адресата се менува на тие места.
+`canonical`, `og:url`, `og:image`, JSON-LD и `sitemap.xml` моментално се поврзани со https://iskrajodesign.github.io/portfolio/. Ако адресата на сајтот се смени (на пример свој домен), таа се менува на сите тие места.
 
 ## Формулар
 
