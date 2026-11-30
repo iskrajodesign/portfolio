@@ -1,4 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://iskrajodesign.github.io/portfolio/</loc><lastmod>2026-11-28</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://iskrajodesign.github.io/portfolio/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/proekti/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/proekti/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/za-mene/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/za-mene/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/prasanja/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/prasanja/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/kontakt/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/kontakt/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/privatnost/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/privatnost/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/uslovi/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/uslovi/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/en/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/en/proekti/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/proekti/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/en/za-mene/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/za-mene/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/en/prasanja/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/prasanja/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/en/kontakt/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/kontakt/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/en/privatnost/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/privatnost/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/en/uslovi/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/uslovi/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/sr/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/sr/proekti/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/proekti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/proekti/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/sr/za-mene/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/za-mene/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/za-mene/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/sr/prasanja/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/prasanja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/prasanja/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/sr/kontakt/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/kontakt/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/sr/privatnost/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/privatnost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/privatnost/"/>
+  </url>
+  <url><loc>https://iskrajodesign.github.io/portfolio/sr/uslovi/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://iskrajodesign.github.io/portfolio/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iskrajodesign.github.io/portfolio/en/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://iskrajodesign.github.io/portfolio/sr/uslovi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iskrajodesign.github.io/portfolio/uslovi/"/>
+  </url>
 </urlset>
