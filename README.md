@@ -5,6 +5,7 @@
 ## Структура
 
     index.html          целата страница: HTML, CSS и JavaScript
+    404.html            страница за грешка 404 (GitHub Pages ја прикажува сама; користи патека /portfolio/, па ако сајтот се префрли на свој домен, смени ја)
     img/                148 датотеки, сите се користат на страницата (.webp, плус og.jpg и apple-touch-icon.png)
     fonts/              8 фонтови (woff2): Old Standard TT, Spectral и Unbounded, кирилица и латиница
     robots.txt          правила за пребарувачи
