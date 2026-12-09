@@ -67,6 +67,13 @@
 .cs-o:hover::before,.cs-o[aria-pressed=true]::before{border-color:#5a524a}
 .cs-o[aria-pressed=true]::after{opacity:1;transform:scale(1)}
 .cs-o{padding-right:80px!important}
+/* Прашања: квадратче */
+.fB:not(.acc) .qs button{position:relative;text-align:left;padding-right:84px}
+.fB:not(.acc) .qs button span::after{display:none!important}
+.fB:not(.acc) .qs button::before{content:"";position:absolute;right:30px;top:50%;margin-top:-12px;width:24px;height:24px;border:2px solid var(--ink);background:var(--ink);pointer-events:none;transition:border-color .3s ease}
+.fB:not(.acc) .qs button::after{content:"";position:absolute;right:20px;top:50%;margin-top:-22px;width:44px;height:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath d='M8 23l10 10L38 9' fill='none' stroke='%23b72a31' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;transform:scale(.5);transition:opacity .25s ease,transform .25s ease;pointer-events:none}
+.fB:not(.acc) .qs button:hover::before,.fB:not(.acc) .qs button[aria-pressed=true]::before{border-color:#5a524a}
+.fB:not(.acc) .qs button[aria-pressed=true]::after{opacity:1;transform:scale(1)}
 /* 1. референци: карусел */
 .tc{position:relative;margin:40px auto 0;max-width:860px;background:var(--deep);border:1px solid var(--line);padding:40px 48px 48px}
 .tc-sl{display:grid}
