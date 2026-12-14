@@ -7,7 +7,7 @@
     index.html          почетна (македонски): HTML, CSS и JavaScript
     proekti/ za-mene/ prasanja/ kontakt/ privatnost/ uslovi/    останатите страници (македонски), секоја со свој index.html
     en/  sr/            истите седум страници на англиски и српски
-    404.html            страница за грешка 404 (GitHub Pages ја прикажува сама; користи патека /portfolio/, па ако сајтот се префрли на свој домен, смени ја)
+    404.html            страница за грешка 404 (сама ја одредува основата: /portfolio/ на GitHub Pages, / на Vercel или свој домен)
     img/                148 датотеки, сите се користат на страницата (.webp, плус og.jpg и apple-touch-icon.png)
     fonts/              8 фонтови (woff2): Old Standard TT, Spectral и Unbounded, кирилица и латиница
     robots.txt          правила за пребарувачи
