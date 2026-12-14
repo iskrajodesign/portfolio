@@ -700,5 +700,5 @@ function show(i){k=(i+n)%n;it.forEach(function(e,j){var on=j===k;e.classList.tog
 function run(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;clearInterval(tm);tm=setInterval(function(){show(k+1)},8000)}
 c.querySelectorAll('.tc-b').forEach(function(b){b.addEventListener('click',function(){show(k+(+b.dataset.d));run()})});
 c.addEventListener('mouseenter',function(){clearInterval(tm)});c.addEventListener('mouseleave',run);c.addEventListener('focusin',function(){clearInterval(tm)});c.addEventListener('focusout',run);
-show(0);run()})();</script></body>
+show(0);run()})();</script><script src="/portfolio/js/phone.js" defer></script></body>
 </html>
