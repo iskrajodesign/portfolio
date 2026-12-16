@@ -23,7 +23,7 @@
 ## Објавување на GitHub Pages
 
 Репозиториум: `iskrajodesign/portfolio`, гранка `main`, папка `/ (root)`.
-Адреса: https://iskrajodesign.github.io/portfolio/
+Адреса: https://www.iskrajodesign.online/
 
 Објавувањето е преку Git push во гранката `main`. Нема build и нема дополнителни чекори.
 
@@ -32,7 +32,7 @@
 
 ## Адреса во `<head>`, sitemap и robots
 
-`canonical`, `og:url`, `og:image`, JSON-LD и `sitemap.xml` моментално се поврзани со https://iskrajodesign.github.io/portfolio/. Ако адресата на сајтот се смени (на пример свој домен), таа се менува на сите тие места.
+`canonical`, `og:url`, `og:image`, JSON-LD и `sitemap.xml` моментално се поврзани со https://www.iskrajodesign.online/. Ако адресата на сајтот се смени (на пример свој домен), таа се менува на сите тие места.
 
 ## Формулар
 

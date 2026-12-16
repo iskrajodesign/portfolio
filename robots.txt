@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iskrajodesign.github.io/portfolio/sitemap.xml
+Sitemap: https://www.iskrajodesign.online/sitemap.xml
